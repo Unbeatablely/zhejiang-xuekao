@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>浙江学考 · 星球探索</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Background texture -->
+<div id="bg-texture"></div>
+
+<!-- L1: Planet Homepage -->
+<main id="view-home" class="view active">
+  <header class="top-bar">
+    <h1 class="site-title">浙江学考 · 星球探索</h1>
+    <nav class="top-nav">
+      <button class="nav-btn" data-view="stats">📊 学习统计</button>
+      <span class="streak-badge">🔥 连续 <span id="streak-count">0</span> 天</span>
+    </nav>
+  </header>
+  <div id="planet-scene" class="planet-scene">
+    <!-- Planets injected by JS -->
+  </div>
+</main>
+
+<!-- L2: Subject Knowledge Map -->
+<main id="view-subject" class="view">
+  <header class="subject-header">
+    <button class="back-btn" data-view="home">← 返回星球</button>
+    <h2 id="subject-title" class="subject-title"></h2>
+    <div class="subject-progress">
+      <span id="subject-progress-text">0%</span>
+      <div class="progress-bar"><div id="subject-progress-fill" class="progress-fill"></div></div>
+    </div>
+  </header>
+  <div class="subject-layout">
+    <aside id="chapter-sidebar" class="chapter-sidebar">
+      <!-- Chapter list injected by JS -->
+    </aside>
+    <div id="knowledge-map" class="knowledge-map-container">
+      <!-- SVG knowledge map injected by JS -->
+    </div>
+  </div>
+  <div id="cross-link-bar" class="cross-link-bar" style="display:none">
+    <!-- Cross-subject links -->
+  </div>
+</main>
+
+<!-- L3: Learning Card (modal overlay) -->
+<div id="learning-card-overlay" class="modal-overlay" style="display:none">
+  <div id="learning-card" class="learning-card">
+    <!-- Injected by JS -->
+  </div>
+</div>
+
+<!-- L4: Quiz Challenge View -->
+<main id="view-quiz" class="view">
+  <header class="quiz-header">
+    <button class="back-btn" data-action="close-quiz">← 返回知识点</button>
+    <h2 id="quiz-title" class="quiz-title"></h2>
+    <span id="quiz-progress-text" class="quiz-progress-text"></span>
+  </header>
+  <div id="quiz-container" class="quiz-container">
+    <!-- Injected by JS -->
+  </div>
+</main>
+
+<!-- Stats Dashboard -->
+<main id="view-stats" class="view">
+  <header class="stats-header">
+    <button class="back-btn" data-view="home">← 返回星球</button>
+    <h2>📊 学习统计</h2>
+  </header>
+  <div id="stats-container" class="stats-container">
+    <!-- Injected by JS -->
+  </div>
+</main>
+
+<script type="module" src="js/data-loader.js"></script>
+<script type="module" src="js/components.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
