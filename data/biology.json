@@ -1,0 +1,2304 @@
+{
+  "id": "biology",
+  "name": "生物",
+  "chapters": [
+    {
+      "id": "bio-01",
+      "title": "细胞的分子组成与结构",
+      "knowledgePoints": [
+        {
+          "id": "bio-elements",
+          "title": "组成细胞的元素和化合物",
+          "content": "<p>细胞是生物体结构和功能的基本单位。C、H、O、N、P、S等属于<strong>大量元素</strong>，Fe、Mn、Zn、Cu、B、Mo等属于<strong>微量元素</strong>。C是最基本的元素。</p><p>细胞中的化合物分为无机化合物（水和无机盐）和有机化合物（糖类、脂质、蛋白质、核酸）。<strong>水</strong>是含量最多的化合物，以自由水和结合水两种形式存在。无机盐以离子形式存在，对维持渗透压和酸碱平衡有重要作用。</p>",
+          "keyPoints": [
+            "C是最基本的元素",
+            "水以自由水和结合水两种形式存在",
+            "无机盐维持渗透压和酸碱平衡",
+            "Fe→血红蛋白，Mg→叶绿素，I→甲状腺激素"
+          ],
+          "crossLinks": [
+            "chem-elements"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "组成生物体最基本的元素是（　）",
+              "options": [
+                "A. O",
+                "B. C",
+                "C. H",
+                "D. N"
+              ],
+              "answer": 1,
+              "analysis": "碳是有机物骨架元素，能形成四个共价键。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "细胞中含量最多的化合物是（　）",
+              "options": [
+                "A. 蛋白质",
+                "B. 糖类",
+                "C. 水",
+                "D. 脂质"
+              ],
+              "answer": 2,
+              "analysis": "水占细胞鲜重的60%-95%。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "属于微量元素的是（　）",
+              "options": [
+                "A. C",
+                "B. H",
+                "C. N",
+                "D. Fe"
+              ],
+              "answer": 3,
+              "analysis": "Fe是微量元素，C、H、N是大量元素。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "叶绿素含有的金属元素是（　）",
+              "options": [
+                "A. Fe",
+                "B. Mg",
+                "C. Ca",
+                "D. Na"
+              ],
+              "answer": 1,
+              "analysis": "Mg²⁺是叶绿素的组成成分。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "细胞中自由水的作用是（　）",
+              "options": [
+                "A. 构成细胞结构",
+                "B. 良好溶剂",
+                "C. 不参与代谢",
+                "D. 结合蛋白质"
+              ],
+              "answer": 1,
+              "analysis": "构成细胞结构是结合水的功能。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "种子晒干主要失去的水是（　）",
+              "options": [
+                "A. 结合水",
+                "B. 自由水",
+                "C. 全部",
+                "D. 矿物质水"
+              ],
+              "answer": 1,
+              "analysis": "晒干主要失去自由水。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "人体缺__会导致甲状腺肿大。",
+              "options": [],
+              "answer": [
+                "碘",
+                "I"
+              ],
+              "analysis": "碘是甲状腺激素的必需元素。"
+            }
+          ]
+        },
+        {
+          "id": "bio-proteins",
+          "title": "蛋白质的结构与功能",
+          "content": "<p>蛋白质是生命活动的主要承担者，基本单位是<strong>氨基酸</strong>（约20种），含—NH₂和—COOH。氨基酸通过<strong>脱水缩合</strong>形成肽键连接成多肽链。</p><p>结构层次：一级→二级(α-螺旋/β-折叠)→三级(三维空间)→四级(亚基组合)。<strong>蛋白质变性</strong>指空间结构被破坏（高温/强酸/强碱），肽键不断裂。</p><p>功能多样：结构蛋白、催化(酶)、运输(血红蛋白)、免疫(抗体)、调节(激素)、识别(糖蛋白)。</p>",
+          "keyPoints": [
+            "氨基酸含—NH₂和—COOH",
+            "脱水缩合→肽键",
+            "变性=空间结构破坏，肽键不断",
+            "功能：结构/催化/运输/免疫/调节/识别"
+          ],
+          "crossLinks": [
+            "chem-organic-acid"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "蛋白质的基本组成单位是（　）",
+              "options": [
+                "A. 核苷酸",
+                "B. 氨基酸",
+                "C. 葡萄糖",
+                "D. 脂肪酸"
+              ],
+              "answer": 1,
+              "analysis": "氨基酸是蛋白质的基本单位。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "连接氨基酸的化学键是（　）",
+              "options": [
+                "A. 氢键",
+                "B. 肽键",
+                "C. 离子键",
+                "D. 磷酸二酯键"
+              ],
+              "answer": 1,
+              "analysis": "肽键通过脱水缩合形成。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "高温使蛋白质变性是因为（　）",
+              "options": [
+                "A. 肽键断裂",
+                "B. 空间结构被破坏",
+                "C. 氨基酸改变",
+                "D. 数目减少"
+              ],
+              "answer": 1,
+              "analysis": "空间结构破坏但肽键不断裂。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "下列属于蛋白质的是（　）",
+              "options": [
+                "A. 性激素",
+                "B. 纤维素",
+                "C. 胰岛素",
+                "D. 脂肪"
+              ],
+              "answer": 2,
+              "analysis": "胰岛素是蛋白质类激素。性激素属于固醇。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "运输O₂的蛋白质是（　）",
+              "options": [
+                "A. 胰岛素",
+                "B. 血红蛋白",
+                "C. 胶原蛋白",
+                "D. 肌球蛋白"
+              ],
+              "answer": 1,
+              "analysis": "血红蛋白在红细胞中运输O₂。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "多样性原因不包括（　）",
+              "options": [
+                "A. 氨基酸种类不同",
+                "B. 肽键结构不同",
+                "C. 排列顺序不同",
+                "D. 空间结构不同"
+              ],
+              "answer": 1,
+              "analysis": "肽键结构都是—CO—NH—。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "两个氨基酸脱水缩合形成的键叫__。",
+              "options": [],
+              "answer": [
+                "肽键"
+              ],
+              "analysis": "—COOH脱—OH，—NH₂脱—H→肽键。"
+            }
+          ]
+        },
+        {
+          "id": "bio-nucleic-acid",
+          "title": "核酸的结构与功能",
+          "content": "<p>核酸包括<strong>DNA</strong>和<strong>RNA</strong>，基本单位是<strong>核苷酸</strong>=磷酸+五碳糖+含氮碱基。</p><p><strong>DNA</strong>：脱氧核糖，碱基A/G/C/T，双螺旋结构，<strong>A=T, G≡C</strong>。主要分布细胞核。<strong>RNA</strong>：核糖，碱基A/G/C/U（U代T），通常单链。包括mRNA、tRNA、rRNA。</p>",
+          "keyPoints": [
+            "核苷酸=磷酸+五碳糖+碱基",
+            "DNA：脱氧核糖、A/T/G/C、双螺旋",
+            "RNA：核糖、A/U/G/C、单链",
+            "A=T(U), G≡C"
+          ],
+          "crossLinks": [
+            "bio-proteins"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "DNA基本单位是（　）",
+              "options": [
+                "A. 氨基酸",
+                "B. 脱氧核苷酸",
+                "C. 核糖核苷酸",
+                "D. 葡萄糖"
+              ],
+              "answer": 1,
+              "analysis": "DNA基本单位是脱氧核苷酸。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "DNA中与A配对的是（　）",
+              "options": [
+                "A. G",
+                "B. C",
+                "C. T",
+                "D. U"
+              ],
+              "answer": 2,
+              "analysis": "A=T（两氢键），G≡C（三氢键）。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "RNA含有的五碳糖是（　）",
+              "options": [
+                "A. 脱氧核糖",
+                "B. 核糖",
+                "C. 葡萄糖",
+                "D. 果糖"
+              ],
+              "answer": 1,
+              "analysis": "RNA含核糖，DNA含脱氧核糖。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "只存在于RNA的碱基是（　）",
+              "options": [
+                "A. A",
+                "B. G",
+                "C. T",
+                "D. U"
+              ],
+              "answer": 3,
+              "analysis": "U是RNA特有，T是DNA特有。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "G≡C间氢键数是（　）",
+              "options": [
+                "A. 1",
+                "B. 2",
+                "C. 3",
+                "D. 4"
+              ],
+              "answer": 2,
+              "analysis": "G≡C间3氢键，A=T间2氢键。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "遗传信息的主要载体是（　）",
+              "options": [
+                "A. 蛋白质",
+                "B. 核酸",
+                "C. 糖类",
+                "D. 脂质"
+              ],
+              "answer": 1,
+              "analysis": "核酸是遗传信息的载体。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "DNA中A与__配对，G与__配对。",
+              "options": [],
+              "answer": [
+                "T",
+                "C"
+              ],
+              "analysis": "A=T（两氢键），G≡C（三氢键）。"
+            }
+          ]
+        },
+        {
+          "id": "bio-carb-lipid",
+          "title": "糖类与脂质",
+          "content": "<p><strong>糖类</strong>由C、H、O组成，H:O=2:1。单糖：葡萄糖、果糖、核糖。二糖：蔗糖、麦芽糖、乳糖。多糖：淀粉(植物储能)、糖原(动物储能)、纤维素(植物细胞壁，人体不能消化)。</p><p><strong>脂质</strong>：脂肪(储能/保温)、磷脂(细胞膜成分)、固醇(胆固醇/性激素/VD)。脂肪H比例高，氧化耗氧多，产能大。</p>",
+          "keyPoints": [
+            "葡萄糖→主要能源",
+            "淀粉→植物储能，糖原→动物储能",
+            "脂肪→良好储能物质",
+            "磷脂→细胞膜重要成分"
+          ],
+          "crossLinks": [
+            "chem-carbohydrate"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "主要能源物质是（　）",
+              "options": [
+                "A. 脂肪",
+                "B. 葡萄糖",
+                "C. ATP",
+                "D. 蛋白质"
+              ],
+              "answer": 1,
+              "analysis": "葡萄糖是主要能源，ATP是直接能源。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "动物储能多糖是（　）",
+              "options": [
+                "A. 淀粉",
+                "B. 纤维素",
+                "C. 糖原",
+                "D. 蔗糖"
+              ],
+              "answer": 2,
+              "analysis": "糖原（肝糖原和肌糖原）是动物储能多糖。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "植物细胞壁主要成分是（　）",
+              "options": [
+                "A. 淀粉",
+                "B. 纤维素",
+                "C. 糖原",
+                "D. 磷脂"
+              ],
+              "answer": 1,
+              "analysis": "纤维素是植物细胞壁的主要多糖。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "等质量氧化放能最多的是（　）",
+              "options": [
+                "A. 葡萄糖",
+                "B. 淀粉",
+                "C. 蛋白质",
+                "D. 脂肪"
+              ],
+              "answer": 3,
+              "analysis": "脂肪C/H比例高，O比例低，放能多。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "属于固醇类的是（　）",
+              "options": [
+                "A. 淀粉",
+                "B. 脂肪",
+                "C. 胆固醇",
+                "D. 磷脂"
+              ],
+              "answer": 2,
+              "analysis": "胆固醇属于固醇类。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "关于糖类的叙述错误的是（　）",
+              "options": [
+                "A. 核糖是RNA成分",
+                "B. 麦芽糖是二糖",
+                "C. 糖原是植物储能多糖",
+                "D. 脱氧核糖是DNA成分"
+              ],
+              "answer": 2,
+              "analysis": "糖原是动物储能多糖。"
+            }
+          ]
+        },
+        {
+          "id": "bio-cell-membrane",
+          "title": "细胞膜的结构与功能",
+          "content": "<p>细胞膜由<strong>脂质和蛋白质</strong>组成。1972年辛格和尼科尔森提出<strong>流动镶嵌模型</strong>：磷脂双分子层为基本骨架，蛋白质镶嵌其中。</p><p><strong>结构特点</strong>：一定的流动性。<strong>功能特点</strong>：选择透过性。功能：①分隔细胞与外界；②控制物质进出；③细胞间信息交流（糖蛋白识别）。</p>",
+          "keyPoints": [
+            "流动镶嵌模型：磷脂双分子层+蛋白质",
+            "结构特点：流动性",
+            "功能特点：选择透过性",
+            "功能：分隔/控制进出/信息交流"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "细胞膜的基本骨架是（　）",
+              "options": [
+                "A. 蛋白质",
+                "B. 磷脂双分子层",
+                "C. 糖蛋白",
+                "D. 胆固醇"
+              ],
+              "answer": 1,
+              "analysis": "磷脂双分子层构成膜的基本骨架。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "细胞膜的结构特点是（　）",
+              "options": [
+                "A. 选择透过性",
+                "B. 全透性",
+                "C. 流动性",
+                "D. 不流动"
+              ],
+              "answer": 2,
+              "analysis": "结构特点：流动性；功能特点：选择透过性。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "糖蛋白的主要功能是（　）",
+              "options": [
+                "A. 运输",
+                "B. 催化",
+                "C. 细胞识别",
+                "D. 产能"
+              ],
+              "answer": 2,
+              "analysis": "糖蛋白位于膜外侧，具有识别/保护功能。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "提出流动镶嵌模型的是（　）",
+              "options": [
+                "A. 施莱登和施旺",
+                "B. 辛格和尼科尔森",
+                "C. 胡克",
+                "D. 达尔文"
+              ],
+              "answer": 1,
+              "analysis": "1972年Singer和Nicolson提出。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "细胞膜功能特点（生理特性）是（　）",
+              "options": [
+                "A. 流动性",
+                "B. 选择透过性",
+                "C. 全透性",
+                "D. 半透性"
+              ],
+              "answer": 1,
+              "analysis": "选择透过性是功能特点。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "细胞膜的功能特点是__。",
+              "options": [],
+              "answer": [
+                "选择透过性"
+              ],
+              "analysis": "水自由通过，离子/小分子选择性通过。"
+            }
+          ]
+        },
+        {
+          "id": "bio-organelles",
+          "title": "细胞器的结构与功能",
+          "content": "<p><strong>双层膜</strong>：线粒体(有氧呼吸/\"动力工厂\")、叶绿体(光合作用)。两者含少量DNA和核糖体，半自主细胞器。</p><p><strong>单层膜</strong>：内质网(蛋白质加工/脂质合成)、高尔基体(加工包装运输/植物形成细胞板)、溶酶体(\"消化车间\")、液泡(调节渗透压)。<strong>无膜</strong>：核糖体(蛋白质合成)、中心体(动物/低等植物有丝分裂形成纺锤体)。</p>",
+          "keyPoints": [
+            "双层膜：线粒体、叶绿体",
+            "单层膜：内质网、高尔基体、溶酶体、液泡",
+            "无膜：核糖体、中心体",
+            "线粒体和叶绿体含DNA→半自主性"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "\"动力工厂\"是（　）",
+              "options": [
+                "A. 叶绿体",
+                "B. 线粒体",
+                "C. 内质网",
+                "D. 高尔基体"
+              ],
+              "answer": 1,
+              "analysis": "线粒体是有氧呼吸主要场所。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "双层膜细胞器是（　）",
+              "options": [
+                "A. 内质网",
+                "B. 高尔基体",
+                "C. 线粒体",
+                "D. 核糖体"
+              ],
+              "answer": 2,
+              "analysis": "线粒体和叶绿体是双层膜。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "蛋白质合成的场所是（　）",
+              "options": [
+                "A. 线粒体",
+                "B. 内质网",
+                "C. 高尔基体",
+                "D. 核糖体"
+              ],
+              "answer": 3,
+              "analysis": "核糖体由rRNA和蛋白质组成。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "\"消化车间\"是（　）",
+              "options": [
+                "A. 线粒体",
+                "B. 液泡",
+                "C. 溶酶体",
+                "D. 高尔基体"
+              ],
+              "answer": 2,
+              "analysis": "溶酶体内含多种水解酶。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "与动物有丝分裂有关的细胞器是（　）",
+              "options": [
+                "A. 核糖体",
+                "B. 中心体",
+                "C. 内质网",
+                "D. 叶绿体"
+              ],
+              "answer": 1,
+              "analysis": "中心体参与形成纺锤体。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "线粒体和叶绿体共同点（　）",
+              "options": [
+                "A. 单层膜",
+                "B. 含DNA",
+                "C. 所有细胞都有",
+                "D. 功能相同"
+              ],
+              "answer": 1,
+              "analysis": "都含少量DNA和核糖体。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "植物细胞中与细胞壁形成有关的细胞器是__。",
+              "options": [],
+              "answer": [
+                "高尔基体"
+              ],
+              "analysis": "高尔基体在分裂末期参与细胞板形成。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-02",
+      "title": "细胞的代谢",
+      "knowledgePoints": [
+        {
+          "id": "bio-enzyme",
+          "title": "酶的特性与作用",
+          "content": "<p><strong>酶</strong>是活细胞产生的具有催化作用的有机物，绝大多数是蛋白质，少数是RNA。作用机理：<strong>降低化学反应的活化能</strong>。</p><p>特性：<strong>高效性</strong>（催化效率极高）、<strong>专一性</strong>（一种酶只催化一种或一类反应）、作用条件<strong>温和性</strong>（需适宜温度/pH）。</p><p>影响因素：温度（低温抑制可恢复，高温→变性不可恢复）、pH（过酸过碱→变性）。</p>",
+          "keyPoints": [
+            "酶大多数是蛋白质，少数RNA",
+            "作用：降低活化能",
+            "特性：高效性、专一性、温和性",
+            "低温抑制可恢复，高温/pH极端→变性不可恢复"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "酶的化学本质主要是（　）",
+              "options": [
+                "A. 糖类",
+                "B. 脂质",
+                "C. 蛋白质",
+                "D. 核酸"
+              ],
+              "answer": 2,
+              "analysis": "绝大多数酶是蛋白质。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "酶的作用机理是（　）",
+              "options": [
+                "A. 提供能量",
+                "B. 降低活化能",
+                "C. 升高活化能",
+                "D. 改变平衡点"
+              ],
+              "answer": 1,
+              "analysis": "降低活化能从而加速反应。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "低温对酶活性的影响（　）",
+              "options": [
+                "A. 变性失活",
+                "B. 抑制但可恢复",
+                "C. 无影响",
+                "D. 永久失活"
+              ],
+              "answer": 1,
+              "analysis": "低温抑制酶活性但不变性。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "酶具有专一性的正确理解（　）",
+              "options": [
+                "A. 一种酶只催化一种或一类反应",
+                "B. 酶只在特定器官",
+                "C. 酶只催化分解",
+                "D. 酶只在特定时间工作"
+              ],
+              "answer": 0,
+              "analysis": "专一性由酶的空间结构决定。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "胃蛋白酶最适pH约（　）",
+              "options": [
+                "A. 1.5-2.0",
+                "B. 6.5-7.5",
+                "C. 7.5-8.5",
+                "D. 9-10"
+              ],
+              "answer": 0,
+              "analysis": "胃蛋白酶在胃酸环境pH1.5-2.0活性最高。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "酶通过降低化学反应的__来加速反应。",
+              "options": [],
+              "answer": [
+                "活化能"
+              ],
+              "analysis": "酶不改变反应的平衡点和方向。"
+            }
+          ]
+        },
+        {
+          "id": "bio-atp",
+          "title": "ATP——细胞的能量\"货币\"",
+          "content": "<p><strong>ATP</strong>（腺苷三磷酸）是细胞生命活动的<strong>直接能源物质</strong>。结构简式：<strong>A—P~P~P</strong>（A=腺苷，P=磷酸基团，~=高能磷酸键）。</p><p>ATP与ADP转化：<strong>ATP ⇌ ADP + Pi + 能量</strong>。ATP在细胞中含量很少，但转化速率极快。远离A的高能磷酸键最易断裂。</p>",
+          "keyPoints": [
+            "ATP是直接能源物质",
+            "结构简式A—P~P~P",
+            "ATP⇌ADP+Pi+能量",
+            "含量少但转化速率快"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "细胞的直接能源物质是（　）",
+              "options": [
+                "A. 葡萄糖",
+                "B. 脂肪",
+                "C. ATP",
+                "D. 糖原"
+              ],
+              "answer": 2,
+              "analysis": "ATP是直接能源，葡萄糖/脂肪需经呼吸作用转化为ATP。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "ATP结构简式为（　）",
+              "options": [
+                "A. A—P—P~P",
+                "B. A—P~P~P",
+                "C. A~P~P—P",
+                "D. A~P—P—P"
+              ],
+              "answer": 1,
+              "analysis": "含2个高能磷酸键。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "'A'代表（　）",
+              "options": [
+                "A. 腺嘌呤",
+                "B. 腺苷",
+                "C. 氨基酸",
+                "D. 核糖"
+              ],
+              "answer": 1,
+              "analysis": "A=腺苷（腺嘌呤+核糖）。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "ATP水解后产物是（　）",
+              "options": [
+                "A. ATP和Pi",
+                "B. ADP和Pi",
+                "C. AMP和PPi",
+                "D. AMP"
+              ],
+              "answer": 1,
+              "analysis": "ATP→ADP+Pi+能量。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "细胞中ATP的特点是（　）",
+              "options": [
+                "A. 含量多转化慢",
+                "B. 含量少转化快",
+                "C. 含量多转化快",
+                "D. 不转化"
+              ],
+              "answer": 1,
+              "analysis": "ATP含量很少但转化极快。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "ATP的中文全称是__。",
+              "options": [],
+              "answer": [
+                "腺苷三磷酸",
+                "三磷酸腺苷"
+              ],
+              "analysis": "Adenosine Triphosphate。"
+            }
+          ]
+        },
+        {
+          "id": "bio-respiration",
+          "title": "细胞呼吸",
+          "content": "<p><strong>细胞呼吸</strong>指有机物在细胞内氧化分解释放能量的过程。有氧呼吸总反应：C₆H₁₂O₆+6O₂+6H₂O→6CO₂+12H₂O+能量。</p><p><strong>三阶段</strong>：①糖酵解（细胞质基质，葡萄糖→丙酮酸+少量ATP）；②柠檬酸循环（线粒体基质，丙酮酸→CO₂+[H]+少量ATP）；③氧化磷酸化（线粒体内膜，[H]+O₂→H₂O+大量ATP）。</p><p><strong>无氧呼吸</strong>（细胞质基质）：产酒精（酵母/植物）或产乳酸（动物）。</p>",
+          "keyPoints": [
+            "有氧呼吸：C₆H₁₂O₆+6O₂→6CO₂+6H₂O+能量",
+            "三阶段：糖酵解→柠檬酸循环→氧化磷酸化",
+            "第3阶段产能最多（线粒体内膜）",
+            "无氧呼吸：产酒精或乳酸"
+          ],
+          "crossLinks": [
+            "chem-redox"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "有氧呼吸主要场所（　）",
+              "options": [
+                "A. 细胞质基质",
+                "B. 线粒体",
+                "C. 叶绿体",
+                "D. 内质网"
+              ],
+              "answer": 1,
+              "analysis": "第2/3阶段在线粒体进行。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "产生ATP最多的阶段（　）",
+              "options": [
+                "A. 糖酵解",
+                "B. 柠檬酸循环",
+                "C. 氧化磷酸化",
+                "D. 相同"
+              ],
+              "answer": 2,
+              "analysis": "第3阶段产生约34个ATP。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "无氧呼吸场所（　）",
+              "options": [
+                "A. 细胞质基质",
+                "B. 线粒体",
+                "C. 叶绿体",
+                "D. 细胞核"
+              ],
+              "answer": 0,
+              "analysis": "无氧呼吸全过程在细胞质基质。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "人体无氧呼吸产物（　）",
+              "options": [
+                "A. 酒精+CO₂",
+                "B. 乳酸",
+                "C. 酒精",
+                "D. CO₂+H₂O"
+              ],
+              "answer": 1,
+              "analysis": "人体产乳酸；酵母产酒精。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "O₂参与呼吸的阶段是（　）",
+              "options": [
+                "A. 糖酵解",
+                "B. 柠檬酸循环",
+                "C. 氧化磷酸化",
+                "D. 全不参与"
+              ],
+              "answer": 2,
+              "analysis": "O₂在氧化磷酸化作为电子受体。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "有氧呼吸中，[H]与O₂结合生成__并释放大量能量。",
+              "options": [],
+              "answer": [
+                "水",
+                "H₂O"
+              ],
+              "analysis": "O₂+4[H]→2H₂O+大量ATP。"
+            }
+          ]
+        },
+        {
+          "id": "bio-photosynthesis",
+          "title": "光合作用",
+          "content": "<p>光合作用总反应式：<strong>6CO₂+12H₂O→C₆H₁₂O₆+6O₂+6H₂O</strong>。场所：叶绿体。</p><p><strong>光反应</strong>（类囊体薄膜）：H₂O→[H]+O₂，ADP+Pi→ATP。<strong>暗反应</strong>（叶绿体基质）：CO₂+C₅→2C₃→C₆H₁₂O₆+C₅。光反应为暗反应提供[H]和ATP。O₂来源于H₂O的光解。</p>",
+          "keyPoints": [
+            "总反应：6CO₂+12H₂O→C₆H₁₂O₆+6O₂+6H₂O",
+            "光反应→O₂/[H]/ATP（类囊体薄膜）",
+            "暗反应→C₃还原→糖（叶绿体基质）",
+            "O₂来源于H₂O的光解"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "光合作用场所（　）",
+              "options": [
+                "A. 线粒体",
+                "B. 叶绿体",
+                "C. 细胞质基质",
+                "D. 内质网"
+              ],
+              "answer": 1,
+              "analysis": "叶绿体是光合作用场所。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "光反应产生（　）",
+              "options": [
+                "A. 葡萄糖",
+                "B. O₂/[H]/ATP",
+                "C. CO₂",
+                "D. C₃"
+              ],
+              "answer": 1,
+              "analysis": "葡萄糖在暗反应中合成。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "光合作用O₂来源于（　）",
+              "options": [
+                "A. CO₂",
+                "B. H₂O",
+                "C. C₆H₁₂O₆",
+                "D. C₃"
+              ],
+              "answer": 1,
+              "analysis": "光反应中H₂O光解→O₂↑。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "暗反应场所（　）",
+              "options": [
+                "A. 类囊体薄膜",
+                "B. 叶绿体基质",
+                "C. 线粒体基质",
+                "D. 细胞质基质"
+              ],
+              "answer": 1,
+              "analysis": "暗反应（卡尔文循环）在叶绿体基质。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "光反应为暗反应提供（　）",
+              "options": [
+                "A. O₂和ATP",
+                "B. [H]和ATP",
+                "C. CO₂",
+                "D. H₂O"
+              ],
+              "answer": 1,
+              "analysis": "[H](NADPH)和ATP供暗反应。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "光合作用暗反应中固定CO₂的物质是__。",
+              "options": [],
+              "answer": [
+                "C₅",
+                "五碳化合物",
+                "RuBP"
+              ],
+              "analysis": "CO₂+C₅→2C₃（CO₂固定反应）。"
+            }
+          ]
+        },
+        {
+          "id": "bio-transport",
+          "title": "物质跨膜运输",
+          "content": "<p><strong>自由扩散</strong>：高→低浓度，不需载体和能量（O₂/CO₂/水）。<strong>协助扩散</strong>：高→低浓度，需载体或通道蛋白（葡萄糖进红细胞）。</p><p><strong>主动运输</strong>：低→高浓度，需载体+能量（Na⁺-K⁺泵）。<strong>胞吞胞吐</strong>：大分子进出细胞，需能量。</p>",
+          "keyPoints": [
+            "自由扩散：不需载体不耗能",
+            "协助扩散：需载体/通道，不耗能",
+            "主动运输：需载体+能量，逆浓度",
+            "胞吞胞吐：大分子，需能量"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "O₂进入细胞的方式（　）",
+              "options": [
+                "A. 主动运输",
+                "B. 自由扩散",
+                "C. 协助扩散",
+                "D. 胞吞"
+              ],
+              "answer": 1,
+              "analysis": "气体小分子自由扩散。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "葡萄糖进入红细胞（　）",
+              "options": [
+                "A. 自由扩散",
+                "B. 协助扩散",
+                "C. 主动运输",
+                "D. 胞吐"
+              ],
+              "answer": 1,
+              "analysis": "需载体但不耗能。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "主动运输需要的条件是（　）",
+              "options": [
+                "A. 载体+能量",
+                "B. 仅载体",
+                "C. 仅能量",
+                "D. 无要求"
+              ],
+              "answer": 0,
+              "analysis": "逆浓度梯度需载体蛋白和ATP。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "分泌蛋白出细胞方式（　）",
+              "options": [
+                "A. 自由扩散",
+                "B. 协助扩散",
+                "C. 主动运输",
+                "D. 胞吐"
+              ],
+              "answer": 3,
+              "analysis": "大分子通过胞吐排出。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "根吸收矿质离子方式（　）",
+              "options": [
+                "A. 自由扩散",
+                "B. 协助扩散",
+                "C. 主动运输",
+                "D. 胞吞"
+              ],
+              "answer": 2,
+              "analysis": "逆浓度梯度需载体+能量。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "物质从高浓度到低浓度不需载体和能量的运输方式叫__。",
+              "options": [],
+              "answer": [
+                "自由扩散",
+                "简单扩散"
+              ],
+              "analysis": "如O₂、CO₂进出细胞。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-03",
+      "title": "细胞的增殖与分化",
+      "knowledgePoints": [
+        {
+          "id": "bio-mitosis",
+          "title": "有丝分裂",
+          "content": "<p>有丝分裂是体细胞增殖方式。细胞周期=分裂间期(G₁/S/G₂)+分裂期(M)。<strong>S期</strong>DNA复制，复制后每条染色体含2条姐妹染色单体。</p><p>分裂期：前期(染色体出现/核膜核仁消失)→中期(排列赤道板，<strong>最佳观察期</strong>)→后期(<strong>着丝粒分裂</strong>/染色单体分开)→末期(核膜核仁重现/细胞质分裂)。</p>",
+          "keyPoints": [
+            "S期→DNA复制",
+            "中期→最佳观察染色体形态时期",
+            "后期→着丝粒分裂→染色单体分开",
+            "动植物区别：中心体/细胞板vs细胞缢裂"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "DNA复制发生在（　）",
+              "options": [
+                "A. G₁期",
+                "B. S期",
+                "C. G₂期",
+                "D. M期"
+              ],
+              "answer": 1,
+              "analysis": "S期是DNA合成期。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "后期分开的是（　）",
+              "options": [
+                "A. 同源染色体",
+                "B. 姐妹染色单体",
+                "C. 非同源染色体",
+                "D. 着丝粒"
+              ],
+              "answer": 1,
+              "analysis": "着丝粒分裂→姐妹染色单体分开。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "观察染色体的最佳时期（　）",
+              "options": [
+                "A. 前期",
+                "B. 中期",
+                "C. 后期",
+                "D. 末期"
+              ],
+              "answer": 1,
+              "analysis": "中期染色体排列在赤道板，形态最清晰。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "动/植物有丝分裂的区别是（　）",
+              "options": [
+                "A. 有无染色体",
+                "B. 有无纺锤体",
+                "C. 有无中心体",
+                "D. 有无DNA复制"
+              ],
+              "answer": 2,
+              "analysis": "动物/低等植物有中心体，高等植物无。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "末期植物细胞形成（　）",
+              "options": [
+                "A. 细胞缢裂",
+                "B. 细胞板→细胞壁",
+                "C. 无变化",
+                "D. 皱缩"
+              ],
+              "answer": 1,
+              "analysis": "植物细胞通过高尔基体形成细胞板。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "有丝分裂中期，染色体排列在细胞的__上。",
+              "options": [],
+              "answer": [
+                "赤道板"
+              ],
+              "analysis": "中期是观察和计数染色体的最佳时期。"
+            }
+          ]
+        },
+        {
+          "id": "bio-meiosis",
+          "title": "减数分裂",
+          "content": "<p><strong>减数分裂</strong>是形成生殖细胞（精子/卵细胞）的方式，染色体复制一次，细胞连续分裂两次，子细胞染色体数目减半。</p><p>减数第一次分裂：同源染色体联会（<strong>交叉互换</strong>）→同源染色体分离→染色体数减半。减数第二次分裂：着丝粒分裂→姐妹染色单体分开（与有丝分裂类似）。</p>",
+          "keyPoints": [
+            "复制一次，分裂两次→染色体减半",
+            "减Ⅰ：同源染色体联会+分离",
+            "减Ⅱ：着丝粒分裂→染色单体分开",
+            "交叉互换发生在减Ⅰ前期"
+          ],
+          "crossLinks": [
+            "bio-mitosis",
+            "bio-mendel"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "减数分裂的结果是（　）",
+              "options": [
+                "A. 染色体数不变",
+                "B. 染色体数减半",
+                "C. 染色体数加倍",
+                "D. 无变化"
+              ],
+              "answer": 1,
+              "analysis": "子细胞染色体数是亲代的一半。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "同源染色体分离发生在（　）",
+              "options": [
+                "A. 减Ⅰ后期",
+                "B. 减Ⅱ后期",
+                "C. 有丝后期",
+                "D. 间期"
+              ],
+              "answer": 0,
+              "analysis": "减Ⅰ后期同源染色体分开。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "交叉互换发生在（　）",
+              "options": [
+                "A. 减Ⅰ前期",
+                "B. 减Ⅰ后期",
+                "C. 减Ⅱ前期",
+                "D. 有丝前期"
+              ],
+              "answer": 0,
+              "analysis": "减Ⅰ前期同源染色体联会时发生交叉互换。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "减Ⅱ中分开的是（　）",
+              "options": [
+                "A. 同源染色体",
+                "B. 姐妹染色单体",
+                "C. 非同源染色体",
+                "D. 着丝粒"
+              ],
+              "answer": 1,
+              "analysis": "减Ⅱ类似有丝分裂，着丝粒分裂→染色单体分开。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "人的精原细胞(2n=46)经减数分裂后精子染色体数是（　）",
+              "options": [
+                "A. 46",
+                "B. 23",
+                "C. 92",
+                "D. 11"
+              ],
+              "answer": 1,
+              "analysis": "减数分裂→染色体减半：46→23。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "减数第一次分裂后期分离的是__。",
+              "options": [],
+              "answer": [
+                "同源染色体"
+              ],
+              "analysis": "减Ⅰ同源染色体分开，减Ⅱ姐妹染色单体分开。"
+            }
+          ]
+        },
+        {
+          "id": "bio-differentiation",
+          "title": "细胞分化与全能性",
+          "content": "<p><strong>细胞分化</strong>：同一来源的细胞在形态、结构和功能上发生稳定性差异的过程。实质是<strong>基因的选择性表达</strong>（遗传物质不变）。</p><p><strong>细胞全能性</strong>：已分化的细胞仍具有发育成完整个体的潜能。植物细胞全能性容易体现（植物组织培养），动物细胞核具有全能性（克隆羊多莉）。</p>",
+          "keyPoints": [
+            "分化=基因选择性表达，遗传物质不变",
+            "分化程度越高，分裂能力越弱",
+            "全能性=发育成完整个体的潜能",
+            "植物细胞全能性>动物细胞核全能性"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "细胞分化的实质是（　）",
+              "options": [
+                "A. 遗传物质改变",
+                "B. 基因选择性表达",
+                "C. 染色体数目变化",
+                "D. 基因突变"
+              ],
+              "answer": 1,
+              "analysis": "分化是基因选择性表达，遗传物质不变。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "下列关于细胞全能性的叙述正确的是（　）",
+              "options": [
+                "A. 分化程度越高全能性越强",
+                "B. 植物细胞具有全能性",
+                "C. 动物所有细胞都有全能性",
+                "D. 全能性与分化无关"
+              ],
+              "answer": 1,
+              "analysis": "植物细胞全能性容易体现，动物主要是细胞核全能性。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "植物组织培养的原理是（　）",
+              "options": [
+                "A. 细胞分裂",
+                "B. 细胞分化",
+                "C. 细胞全能性",
+                "D. 细胞衰老"
+              ],
+              "answer": 2,
+              "analysis": "利用植物细胞的全能性进行组织培养。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "克隆羊多莉证明了（　）",
+              "options": [
+                "A. 动物体细胞全能性",
+                "B. 动物细胞核全能性",
+                "C. 动物不能克隆",
+                "D. 无性繁殖不可行"
+              ],
+              "answer": 1,
+              "analysis": "多莉羊证明高度分化的动物细胞核具有全能性。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "细胞分化的实质是__的选择性表达。",
+              "options": [],
+              "answer": [
+                "基因"
+              ],
+              "analysis": "分化过程中遗传物质不变，只是基因选择性表达。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-04",
+      "title": "遗传与变异",
+      "knowledgePoints": [
+        {
+          "id": "bio-mendel",
+          "title": "孟德尔遗传定律",
+          "content": "<p><strong>分离定律</strong>：一对等位基因在形成配子时分离，分别进入不同配子。杂合子自交后代性状分离比为<strong>3:1</strong>，测交比为<strong>1:1</strong>。</p><p><strong>自由组合定律</strong>：两对（或以上）等位基因在形成配子时自由组合（位于非同源染色体上）。F₂表现型比为<strong>9:3:3:1</strong>。</p>",
+          "keyPoints": [
+            "分离定律：一对基因→配子分离→3:1",
+            "自由组合：两对基因（非同源染色体）→9:3:3:1",
+            "测交：验证基因型→1:1或1:1:1:1",
+            "等位基因=同源染色体同位置控制相对性状"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "杂合子(Aa)自交后代基因型比例为（　）",
+              "options": [
+                "A. 3:1",
+                "B. 1:2:1",
+                "C. 9:3:3:1",
+                "D. 1:1"
+              ],
+              "answer": 1,
+              "analysis": "Aa×Aa→AA:Aa:aa=1:2:1。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "F₁(YyRr)自交F₂表现型比为（　）",
+              "options": [
+                "A. 1:1",
+                "B. 3:1",
+                "C. 9:3:3:1",
+                "D. 1:2:1"
+              ],
+              "answer": 2,
+              "analysis": "两对基因自由组合→9:3:3:1。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "测交是指与（　）杂交",
+              "options": [
+                "A. 显性纯合子",
+                "B. 隐性纯合子",
+                "C. 杂合子",
+                "D. 任意个体"
+              ],
+              "answer": 1,
+              "analysis": "测交=未知基因型×隐性纯合子，用于验证基因型。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "分离定律的实质是（　）",
+              "options": [
+                "A. 等位基因在配子中分离",
+                "B. 非同源染色体自由组合",
+                "C. 基因突变",
+                "D. 基因重组"
+              ],
+              "answer": 0,
+              "analysis": "等位基因在减数分裂形成配子时彼此分离。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "自由组合定律适用的条件（　）",
+              "options": [
+                "A. 同源染色体上基因",
+                "B. 非同源染色体上基因",
+                "C. 任何两对基因",
+                "D. 仅性染色体上基因"
+              ],
+              "answer": 1,
+              "analysis": "自由组合=非同源染色体上的非等位基因自由组合。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "F₁杂合子自交，后代性状分离比为__。",
+              "options": [],
+              "answer": [
+                "3:1",
+                "3比1"
+              ],
+              "analysis": "显性:隐性=3:1，基因型比1:2:1。"
+            }
+          ]
+        },
+        {
+          "id": "bio-sex-linkage",
+          "title": "伴性遗传",
+          "content": "<p><strong>伴性遗传</strong>：位于性染色体上的基因所控制的性状与性别相关联的遗传现象。人类<strong>红绿色盲</strong>和<strong>血友病</strong>是伴X隐性遗传病。</p><p>伴X隐性遗传特点：①男患者多于女患者；②交叉遗传（母→子，父→女）；③女患者的父亲和儿子一定患病。</p>",
+          "keyPoints": [
+            "伴X隐性：男患者多、交叉遗传",
+            "母→子，父→女",
+            "女患者父亲和儿子一定患病",
+            "实例：红绿色盲、血友病"
+          ],
+          "crossLinks": [
+            "bio-mendel"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "红绿色盲的遗传方式是（　）",
+              "options": [
+                "A. 常染色体显性",
+                "B. 常染色体隐性",
+                "C. 伴X隐性",
+                "D. 伴X显性"
+              ],
+              "answer": 2,
+              "analysis": "红绿色盲是伴X染色体隐性遗传病。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "伴X隐性遗传的特点（　）",
+              "options": [
+                "A. 男女发病率相同",
+                "B. 男患者多于女患者",
+                "C. 女患者多于男患者",
+                "D. 不交叉遗传"
+              ],
+              "answer": 1,
+              "analysis": "男(XᵇY)只需一个致病基因即患病。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "女色盲患者的父亲（　）",
+              "options": [
+                "A. 一定是色盲",
+                "B. 一定正常",
+                "C. 可能正常",
+                "D. 不确定"
+              ],
+              "answer": 0,
+              "analysis": "女患者基因型XᵇXᵇ，父亲为XᵇY→一定色盲。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "下列属于伴X隐性遗传病的是（　）",
+              "options": [
+                "A. 白化病",
+                "B. 血友病",
+                "C. 多指",
+                "D. 先天性聋哑"
+              ],
+              "answer": 1,
+              "analysis": "血友病是伴X隐性遗传。白化病是常染色体隐性。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "女色盲患者的__和__一定患病。",
+              "options": [],
+              "answer": [
+                "父亲",
+                "儿子"
+              ],
+              "analysis": "女患者XᵇXᵇ→父亲XᵇY→儿子XᵇY，均患病。"
+            }
+          ]
+        },
+        {
+          "id": "bio-dna-replication",
+          "title": "DNA的复制",
+          "content": "<p>DNA复制发生在<strong>间期S期</strong>，方式为<strong>半保留复制</strong>。过程：解旋→以母链为模板合成子链→形成两个相同DNA分子（各含一条母链和一条新链）。</p><p>复制条件：模板（解旋后的两条母链）、原料（四种脱氧核苷酸）、能量（ATP）、酶（解旋酶、DNA聚合酶等）。</p>",
+          "keyPoints": [
+            "复制方式：半保留复制",
+            "时期：间期S期",
+            "条件：模板/原料/能量/酶",
+            "每个新DNA=一条母链+一条新链"
+          ],
+          "crossLinks": [
+            "bio-nucleic-acid",
+            "bio-mitosis"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "DNA复制的方式是（　）",
+              "options": [
+                "A. 全保留复制",
+                "B. 半保留复制",
+                "C. 分散复制",
+                "D. 随机复制"
+              ],
+              "answer": 1,
+              "analysis": "每个子DNA含一条母链和一条新链。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "DNA复制发生在（　）",
+              "options": [
+                "A. G₁期",
+                "B. S期",
+                "C. G₂期",
+                "D. M期"
+              ],
+              "answer": 1,
+              "analysis": "S期为DNA合成期。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "DNA复制不需要（　）",
+              "options": [
+                "A. 模板",
+                "B. 原料",
+                "C. 能量",
+                "D. 核糖体"
+              ],
+              "answer": 3,
+              "analysis": "DNA复制在细胞核中，需模板/原料/能量/酶，不需核糖体。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "复制后每个DNA含（　）",
+              "options": [
+                "A. 两条旧链",
+                "B. 一条旧链+一条新链",
+                "C. 两条新链",
+                "D. 随机"
+              ],
+              "answer": 1,
+              "analysis": "半保留复制→一旧一新。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "DNA复制的方式称为__复制。",
+              "options": [],
+              "answer": [
+                "半保留"
+              ],
+              "analysis": "每个子DNA=一条旧链(模板)+一条新链(合成)。"
+            }
+          ]
+        },
+        {
+          "id": "bio-mutation",
+          "title": "基因突变与染色体变异",
+          "content": "<p><strong>基因突变</strong>：DNA分子中碱基对的增添、缺失或替换引起的基因结构改变。特点：<strong>不定向性、随机性、低频性、多害少利性</strong>。是生物变异的根本来源。</p><p><strong>染色体变异</strong>：染色体数目变异（如21三体综合征）和结构变异（缺失/重复/倒位/易位）。</p>",
+          "keyPoints": [
+            "基因突变：碱基对变化→基因结构改变",
+            "突变特点：不定向/随机/低频/多害少利",
+            "染色体数目变异→如21三体综合征",
+            "突变是生物变异的根本来源"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "基因突变是指（　）",
+              "options": [
+                "A. 染色体数目变化",
+                "B. DNA碱基对变化",
+                "C. 染色体结构变化",
+                "D. 蛋白质结构变化"
+              ],
+              "answer": 1,
+              "analysis": "基因突变是DNA分子中碱基对的改变。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "突变的特点不包括（　）",
+              "options": [
+                "A. 不定向性",
+                "B. 高频性",
+                "C. 随机性",
+                "D. 多害少利性"
+              ],
+              "answer": 1,
+              "analysis": "基因突变具有低频性（不是高频）。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "21三体综合征属于（　）",
+              "options": [
+                "A. 基因突变",
+                "B. 染色体数目变异",
+                "C. 染色体结构变异",
+                "D. 基因重组"
+              ],
+              "answer": 1,
+              "analysis": "21号染色体多一条→染色体数目变异。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "生物变异的根本来源是（　）",
+              "options": [
+                "A. 基因重组",
+                "B. 基因突变",
+                "C. 染色体变异",
+                "D. 环境变化"
+              ],
+              "answer": 1,
+              "analysis": "突变产生新基因，是变异的根本来源。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "镰刀型细胞贫血症的直接原因是（　）",
+              "options": [
+                "A. 染色体变异",
+                "B. 基因突变",
+                "C. 基因重组",
+                "D. 环境"
+              ],
+              "answer": 1,
+              "analysis": "β珠蛋白基因突变→氨基酸替换→血红蛋白异常。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "基因突变是DNA分子中__对的改变。",
+              "options": [],
+              "answer": [
+                "碱基"
+              ],
+              "analysis": "碱基对增添、缺失或替换→基因结构改变。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-05",
+      "title": "生物的进化",
+      "knowledgePoints": [
+        {
+          "id": "bio-natural-selection",
+          "title": "自然选择学说",
+          "content": "<p>达尔文<strong>自然选择学说</strong>要点：①过度繁殖；②生存斗争；③遗传变异；④适者生存。自然选择决定生物进化的方向。</p><p>现代生物进化理论：<strong>种群</strong>是生物进化的基本单位，进化的实质是种群基因频率的改变。突变和基因重组提供进化的原材料，自然选择决定进化方向，隔离导致物种形成。</p>",
+          "keyPoints": [
+            "达尔文学说：过度繁殖→生存斗争→适者生存",
+            "种群是进化基本单位",
+            "进化实质=基因频率改变",
+            "隔离→新物种形成"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "自然选择学说的提出者是（　）",
+              "options": [
+                "A. 拉马克",
+                "B. 达尔文",
+                "C. 孟德尔",
+                "D. 摩尔根"
+              ],
+              "answer": 1,
+              "analysis": "达尔文1859年《物种起源》提出自然选择学说。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "生物进化的基本单位是（　）",
+              "options": [
+                "A. 个体",
+                "B. 种群",
+                "C. 群落",
+                "D. 生态系统"
+              ],
+              "answer": 1,
+              "analysis": "种群是进化的基本单位。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "进化的实质是（　）",
+              "options": [
+                "A. 个体基因变化",
+                "B. 种群基因频率改变",
+                "C. 染色体数目变化",
+                "D. 形态改变"
+              ],
+              "answer": 1,
+              "analysis": "进化=种群基因频率的定向改变。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "新物种形成的标志是（　）",
+              "options": [
+                "A. 地理隔离",
+                "B. 生殖隔离",
+                "C. 形态差异",
+                "D. 基因突变"
+              ],
+              "answer": 1,
+              "analysis": "生殖隔离的出现标志着新物种的形成。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "为进化提供原材料的是（　）",
+              "options": [
+                "A. 自然选择",
+                "B. 突变和基因重组",
+                "C. 隔离",
+                "D. 适者生存"
+              ],
+              "answer": 1,
+              "analysis": "突变+重组→变异→自然选择→进化。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "生物进化的基本单位是__。",
+              "options": [],
+              "answer": [
+                "种群"
+              ],
+              "analysis": "种群是生活在一定区域的同种生物的全部个体。"
+            }
+          ]
+        },
+        {
+          "id": "bio-evolution-evidence",
+          "title": "生物进化的证据",
+          "content": "<p>生物进化的证据包括：<strong>化石证据</strong>（最直接的证据）、<strong>比较解剖学证据</strong>（同源器官）、<strong>胚胎学证据</strong>（早期胚胎相似）、<strong>分子生物学证据</strong>（DNA/蛋白质序列相似度）。</p>",
+          "keyPoints": [
+            "化石→最直接的进化证据",
+            "同源器官→比较解剖学",
+            "早期胚胎相似→胚胎学",
+            "DNA/蛋白质序列→分子水平"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "生物进化最直接的证据是（　）",
+              "options": [
+                "A. 比较解剖学",
+                "B. 化石",
+                "C. 胚胎学",
+                "D. 分子生物学"
+              ],
+              "answer": 1,
+              "analysis": "化石记录了生物演化的历史。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "蝙蝠翼手和鲸鳍属于（　）",
+              "options": [
+                "A. 同功器官",
+                "B. 同源器官",
+                "C. 痕迹器官",
+                "D. 无关"
+              ],
+              "answer": 1,
+              "analysis": "同源器官=来源相同、结构相似、功能可能不同。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "分子水平进化证据来自（　）",
+              "options": [
+                "A. DNA序列比对",
+                "B. 化石",
+                "C. 化石",
+                "D. 形态学"
+              ],
+              "answer": 0,
+              "analysis": "DNA/蛋白质序列相似度越高→亲缘关系越近。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "生物进化最直接的证据是__。",
+              "options": [],
+              "answer": [
+                "化石"
+              ],
+              "analysis": "化石记录了生物形态结构的演化历程。"
+            }
+          ]
+        },
+        {
+          "id": "bio-speciation",
+          "title": "物种形成",
+          "content": "<p>物种形成的三个环节：<strong>突变和基因重组</strong>（原材料）→<strong>自然选择</strong>（决定方向）→<strong>隔离</strong>（必要条件）。</p><p>隔离包括<strong>地理隔离</strong>（同一物种因地理障碍分隔）和<strong>生殖隔离</strong>（不能交配或产生可育后代）。地理隔离→长期→生殖隔离→新物种。</p>",
+          "keyPoints": [
+            "三环节：突变重组→自然选择→隔离",
+            "地理隔离→生殖隔离→新物种",
+            "生殖隔离=新物种形成标志",
+            "隔离是物种形成的必要条件"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "新物种形成的必要条件是（　）",
+              "options": [
+                "A. 基因突变",
+                "B. 隔离",
+                "C. 自然选择",
+                "D. 基因重组"
+              ],
+              "answer": 1,
+              "analysis": "隔离阻断基因交流，是物种形成的必要条件。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "地理隔离和生殖隔离的关系是（　）",
+              "options": [
+                "A. 地理隔离一定导致生殖隔离",
+                "B. 地理隔离是生殖隔离的前提之一",
+                "C. 两者无关",
+                "D. 生殖隔离导致地理隔离"
+              ],
+              "answer": 1,
+              "analysis": "地理隔离→阻断基因交流→积累差异→生殖隔离。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "新物种形成的标志是__的出现。",
+              "options": [],
+              "answer": [
+                "生殖隔离"
+              ],
+              "analysis": "不能交配或交配后不能产生可育后代。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-06",
+      "title": "稳态与调节",
+      "knowledgePoints": [
+        {
+          "id": "bio-homeostasis",
+          "title": "内环境与稳态",
+          "content": "<p><strong>内环境</strong>（细胞外液）包括血浆、组织液和淋巴，是细胞直接生活的环境。<strong>稳态</strong>指正常机体通过调节，使内环境的理化性质（温度/pH/渗透压等）保持相对稳定的状态。</p><p>稳态的维持需要<strong>神经—体液—免疫调节</strong>网络的协调。稳态是机体进行正常生命活动的必要条件。</p>",
+          "keyPoints": [
+            "内环境=血浆+组织液+淋巴",
+            "稳态=内环境理化性质相对稳定",
+            "调节机制：神经-体液-免疫网络",
+            "稳态是生命活动必要条件"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "人体内环境是指（　）",
+              "options": [
+                "A. 细胞内液",
+                "B. 细胞外液",
+                "C. 血液",
+                "D. 消化液"
+              ],
+              "answer": 1,
+              "analysis": "内环境=细胞外液（血浆/组织液/淋巴）。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "内环境稳态的维持依赖于（　）",
+              "options": [
+                "A. 仅神经系统",
+                "B. 神经-体液-免疫网络",
+                "C. 仅激素",
+                "D. 仅免疫系统"
+              ],
+              "answer": 1,
+              "analysis": "三者协调维持稳态。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "关于稳态的叙述错误的是（　）",
+              "options": [
+                "A. 稳态是相对的",
+                "B. 稳态是动态平衡",
+                "C. 稳态一旦建立永不变化",
+                "D. 稳态被破坏→疾病"
+              ],
+              "answer": 2,
+              "analysis": "稳态是动态的相对稳定，会波动。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "下列不属于内环境的是（　）",
+              "options": [
+                "A. 血浆",
+                "B. 组织液",
+                "C. 细胞内液",
+                "D. 淋巴"
+              ],
+              "answer": 2,
+              "analysis": "细胞内液不属于内环境，内环境=细胞外液。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "人体内环境包括__、__和淋巴。",
+              "options": [],
+              "answer": [
+                "血浆",
+                "组织液"
+              ],
+              "analysis": "内环境是细胞直接生活的液体环境。"
+            }
+          ]
+        },
+        {
+          "id": "bio-neural",
+          "title": "神经调节",
+          "content": "<p>神经调节的基本方式是<strong>反射</strong>，结构基础是<strong>反射弧</strong>（感受器→传入神经→神经中枢→传出神经→效应器）。</p><p>兴奋在神经纤维上以<strong>电信号</strong>传导，在<strong>突触</strong>处以化学信号（<strong>神经递质</strong>）传递。突触传递是单向的（突触前膜→突触间隙→突触后膜）。</p>",
+          "keyPoints": [
+            "反射弧=感受器→传入→中枢→传出→效应器",
+            "神经纤维→电信号传导",
+            "突触→化学信号(神经递质)单向传递",
+            "反射是神经调节基本方式"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "神经调节的基本方式是（　）",
+              "options": [
+                "A. 反应",
+                "B. 反射",
+                "C. 应激性",
+                "D. 兴奋"
+              ],
+              "answer": 1,
+              "analysis": "反射是神经调节的基本方式。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "反射弧中，传出神经连接（　）",
+              "options": [
+                "A. 感受器",
+                "B. 神经中枢",
+                "C. 效应器",
+                "D. 传入神经"
+              ],
+              "answer": 2,
+              "analysis": "反射弧：感受器→传入→中枢→传出→效应器。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "兴奋在突触处传递特点是（　）",
+              "options": [
+                "A. 双向传递",
+                "B. 单向传递",
+                "C. 无方向性",
+                "D. 有时单向有时双向"
+              ],
+              "answer": 1,
+              "analysis": "神经递质只能由突触前膜释放→突触后膜接收。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "神经递质释放的方式是（　）",
+              "options": [
+                "A. 自由扩散",
+                "B. 胞吐",
+                "C. 协助扩散",
+                "D. 主动运输"
+              ],
+              "answer": 1,
+              "analysis": "神经递质通过胞吐释放到突触间隙。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "神经调节的基本方式是__，结构基础是__。",
+              "options": [],
+              "answer": [
+                "反射",
+                "反射弧"
+              ],
+              "analysis": "反射弧=感受器+传入神经+神经中枢+传出神经+效应器。"
+            }
+          ]
+        },
+        {
+          "id": "bio-hormone",
+          "title": "体液调节（激素调节）",
+          "content": "<p>激素调节特点：微量高效、通过<strong>体液运输</strong>、作用于靶细胞（特异性受体）。</p><p>人体主要激素：生长激素（垂体→促进生长）、甲状腺激素（甲状腺→促进代谢和发育）、胰岛素（胰岛B细胞→降低血糖）、胰高血糖素（胰岛A细胞→升高血糖）、性激素（性腺→促进生殖器官发育）。</p><p><strong>血糖调节</strong>：胰岛素和胰高血糖素的拮抗作用维持血糖平衡（正常值0.8-1.2g/L）。</p>",
+          "keyPoints": [
+            "激素调节：微量高效、体液运输、靶细胞",
+            "生长激素→垂体",
+            "甲状腺激素→代谢/发育",
+            "胰岛素↓血糖/胰高血糖素↑血糖→拮抗"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "分泌生长激素的器官是（　）",
+              "options": [
+                "A. 甲状腺",
+                "B. 垂体",
+                "C. 胰岛",
+                "D. 性腺"
+              ],
+              "answer": 1,
+              "analysis": "垂体分泌生长激素。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "降低血糖的激素是（　）",
+              "options": [
+                "A. 胰岛素",
+                "B. 胰高血糖素",
+                "C. 肾上腺素",
+                "D. 甲状腺激素"
+              ],
+              "answer": 0,
+              "analysis": "胰岛素促进血糖→糖原/脂肪，降低血糖。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "胰岛素由哪种细胞分泌（　）",
+              "options": [
+                "A. 胰岛A细胞",
+                "B. 胰岛B细胞",
+                "C. 肝细胞",
+                "D. 肌细胞"
+              ],
+              "answer": 1,
+              "analysis": "胰岛B细胞分泌胰岛素，胰岛A细胞分泌胰高血糖素。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "激素调节的特点不包括（　）",
+              "options": [
+                "A. 微量高效",
+                "B. 通过体液运输",
+                "C. 作用于所有细胞",
+                "D. 作用于靶细胞"
+              ],
+              "answer": 2,
+              "analysis": "激素只作用于靶细胞（有特异性受体）。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "人体空腹血糖正常值约为（　）",
+              "options": [
+                "A. 0.1-0.3g/L",
+                "B. 0.8-1.2g/L",
+                "C. 2-3g/L",
+                "D. 5-10g/L"
+              ],
+              "answer": 1,
+              "analysis": "正常空腹血糖0.8-1.2g/L(3.9-6.1mmol/L)。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "人体胰岛B细胞分泌__，能__血糖。",
+              "options": [],
+              "answer": [
+                "胰岛素",
+                "降低"
+              ],
+              "analysis": "胰岛素促进葡萄糖进入细胞和转化为糖原。"
+            }
+          ]
+        },
+        {
+          "id": "bio-immunity",
+          "title": "免疫调节",
+          "content": "<p>免疫系统由免疫器官、免疫细胞和免疫活性物质组成。<strong>特异性免疫</strong>包括体液免疫（B细胞→浆细胞→抗体）和细胞免疫（T细胞→效应T细胞→攻击靶细胞）。</p><p>免疫系统的功能：<strong>防卫</strong>（抵御病原体）、<strong>监控</strong>和<strong>清除</strong>（清除癌细胞/衰老细胞）。过敏反应和自身免疫病是免疫功能过强所致，AIDS是免疫功能缺陷。</p>",
+          "keyPoints": [
+            "特异性免疫：体液免疫(B→抗体)+细胞免疫(T→攻击)",
+            "免疫功能：防卫/监控/清除",
+            "免疫过强→过敏/自身免疫病",
+            "免疫缺陷→AIDS"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "体液免疫中产生抗体的细胞是（　）",
+              "options": [
+                "A. T细胞",
+                "B. 浆细胞",
+                "C. 巨噬细胞",
+                "D. 记忆B细胞"
+              ],
+              "answer": 1,
+              "analysis": "浆细胞由B细胞分化而来，产生抗体。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "HIV攻击的细胞主要是（　）",
+              "options": [
+                "A. B细胞",
+                "B. T细胞",
+                "C. 巨噬细胞",
+                "D. 红细胞"
+              ],
+              "answer": 1,
+              "analysis": "HIV主要攻击辅助T细胞→免疫缺陷。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "过敏反应属于（　）",
+              "options": [
+                "A. 免疫过强",
+                "B. 免疫缺陷",
+                "C. 正常免疫",
+                "D. 免疫低下"
+              ],
+              "answer": 0,
+              "analysis": "过敏是免疫功能过强/失调的表现。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "下列关于抗体的叙述正确的是（　）",
+              "options": [
+                "A. 化学本质是糖类",
+                "B. 由T细胞产生",
+                "C. 化学本质是蛋白质",
+                "D. 是非特异性免疫"
+              ],
+              "answer": 2,
+              "analysis": "抗体=免疫球蛋白(Ig)，由浆细胞产生。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "特异性免疫包括__免疫和__免疫。",
+              "options": [],
+              "answer": [
+                "体液",
+                "细胞"
+              ],
+              "analysis": "体液免疫→B细胞→抗体；细胞免疫→T细胞→直接攻击。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-07",
+      "title": "生态系统",
+      "knowledgePoints": [
+        {
+          "id": "bio-population",
+          "title": "种群与群落",
+          "content": "<p><strong>种群</strong>：一定区域内同种生物的全部个体。种群数量特征：种群密度（最基本）、出生率和死亡率、迁入和迁出、年龄组成、性别比例。</p><p><strong>群落</strong>：一定区域内所有生物的总和。群落的种间关系：捕食、竞争、寄生、互利共生。群落空间结构：垂直结构（分层现象）和水平结构。</p>",
+          "keyPoints": [
+            "种群=同种生物全部个体",
+            "种群密度→最基本数量特征",
+            "群落=所有生物总和",
+            "种间关系：捕食/竞争/寄生/互利共生"
+          ],
+          "crossLinks": [],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "种群最基本的数量特征是（　）",
+              "options": [
+                "A. 出生率",
+                "B. 死亡率",
+                "C. 种群密度",
+                "D. 性别比例"
+              ],
+              "answer": 2,
+              "analysis": "种群密度是种群最基本的数量特征。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "下列属于群落的是（　）",
+              "options": [
+                "A. 一片森林中所有松树",
+                "B. 一片森林中所有生物",
+                "C. 森林+土壤",
+                "D. 一片森林所有动物"
+              ],
+              "answer": 1,
+              "analysis": "群落=一定区域内所有生物的总和。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "地衣中的藻类和真菌属于（　）",
+              "options": [
+                "A. 捕食",
+                "B. 竞争",
+                "C. 寄生",
+                "D. 互利共生"
+              ],
+              "answer": 3,
+              "analysis": "藻类提供有机物，真菌提供水和无机盐→互利共生。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "森林中植物自上而下的分层属于（　）",
+              "options": [
+                "A. 水平结构",
+                "B. 垂直结构",
+                "C. 时间结构",
+                "D. 营养结构"
+              ],
+              "answer": 1,
+              "analysis": "垂直结构→分层现象。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "一定区域内同种生物的全部个体构成一个__。",
+              "options": [],
+              "answer": [
+                "种群"
+              ],
+              "analysis": "种群是生物进化和繁殖的基本单位。"
+            }
+          ]
+        },
+        {
+          "id": "bio-ecosystem",
+          "title": "生态系统的结构与功能",
+          "content": "<p><strong>生态系统</strong>=生物群落+无机环境。组成成分：非生物物质和能量、生产者（绿色植物→自养）、消费者（动物→异养）、分解者（细菌/真菌→分解有机物）。</p><p>生态系统的<strong>能量流动</strong>：单向流动、逐级递减（传递效率约10%-20%）。<strong>物质循环</strong>：C、H、O、N等元素在生物群落和无机环境间循环（碳循环最重要）。</p>",
+          "keyPoints": [
+            "生态系统=生物群落+无机环境",
+            "能量流动：单向/逐级递减/10%-20%",
+            "物质循环：循环利用",
+            "食物链/食物网→营养结构"
+          ],
+          "crossLinks": [
+            "geo-ecosystem"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "生态系统能量流动的特点（　）",
+              "options": [
+                "A. 循环利用",
+                "B. 单向流动/逐级递减",
+                "C. 可逆",
+                "D. 总量不变"
+              ],
+              "answer": 1,
+              "analysis": "能量单向逐级递减，物质可循环。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "在生态系统中属于生产者的是（　）",
+              "options": [
+                "A. 动物",
+                "B. 绿色植物",
+                "C. 细菌",
+                "D. 真菌"
+              ],
+              "answer": 1,
+              "analysis": "绿色植物通过光合作用制造有机物→生产者。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "能量在相邻营养级间传递效率约（　）",
+              "options": [
+                "A. 1%-5%",
+                "B. 10%-20%",
+                "C. 50%-60%",
+                "D. 80%-90%"
+              ],
+              "answer": 1,
+              "analysis": "传递效率约为10%-20%。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "碳在无机环境与生物群落间循环的主要形式是（　）",
+              "options": [
+                "A. 碳酸盐",
+                "B. CO₂",
+                "C. 有机物",
+                "D. 碳单质"
+              ],
+              "answer": 1,
+              "analysis": "碳在无机环境中以CO₂形式存在。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "在食物链中属于分解者的是（　）",
+              "options": [
+                "A. 植物",
+                "B. 食草动物",
+                "C. 细菌和真菌",
+                "D. 食肉动物"
+              ],
+              "answer": 2,
+              "analysis": "分解者→分解动植物遗体→矿质元素回归环境。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "生态系统能量流动的两个特点是__和__。",
+              "options": [],
+              "answer": [
+                "单向流动",
+                "逐级递减"
+              ],
+              "analysis": "能量沿食物链单向流动，每个营养级只能利用上一级能量的10%-20%。"
+            }
+          ]
+        },
+        {
+          "id": "bio-ecological-balance",
+          "title": "生态平衡与保护",
+          "content": "<p><strong>生态平衡</strong>：生态系统发展到一定阶段，其结构和功能保持相对稳定的状态。生态系统具有<strong>自我调节能力</strong>（反馈调节），但调节能力有限。</p><p><strong>生物多样性</strong>：遗传多样性、物种多样性、生态系统多样性三个层次。保护措施：就地保护（自然保护区）、迁地保护（动物园/植物园）。</p>",
+          "keyPoints": [
+            "生态系统具有自我调节能力",
+            "调节能力有限→破坏超限→失调",
+            "生物多样性三层次：遗传/物种/生态系统",
+            "就地保护→自然保护区（最有效）"
+          ],
+          "crossLinks": [
+            "geo-environment"
+          ],
+          "questions": [
+            {
+              "type": "single-choice",
+              "stem": "生物多样性不包括（　）",
+              "options": [
+                "A. 遗传多样性",
+                "B. 物种多样性",
+                "C. 生态系统多样性",
+                "D. 环境多样性"
+              ],
+              "answer": 3,
+              "analysis": "三层次：遗传(基因)/物种/生态系统多样性。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "保护生物多样性最有效的措施是（　）",
+              "options": [
+                "A. 迁地保护",
+                "B. 就地保护",
+                "C. 建立基因库",
+                "D. 人工繁殖"
+              ],
+              "answer": 1,
+              "analysis": "就地保护(建立自然保护区)→最有效措施。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "以下关于生态平衡的叙述正确的是（　）",
+              "options": [
+                "A. 绝对稳定",
+                "B. 动态相对稳定",
+                "C. 无法自我调节",
+                "D. 调节能力无限"
+              ],
+              "answer": 1,
+              "analysis": "生态平衡是动态的相对稳定，具自我调节能力。"
+            },
+            {
+              "type": "single-choice",
+              "stem": "外来物种入侵可能破坏生态平衡是因为（　）",
+              "options": [
+                "A. 增加了生物多样性",
+                "B. 缺乏天敌",
+                "C. 增加了食物",
+                "D. 气候改变"
+              ],
+              "answer": 1,
+              "analysis": "无天敌→外来种大量繁殖→破坏原有生态平衡。"
+            },
+            {
+              "type": "fill-blank",
+              "stem": "生物多样性的三个层次是遗传多样性、__多样性和__多样性。",
+              "options": [],
+              "answer": [
+                "物种",
+                "生态系统"
+              ],
+              "analysis": "遗传→物种→生态系统，层层递进。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
