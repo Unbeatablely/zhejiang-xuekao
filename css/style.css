@@ -130,11 +130,18 @@ h3 { font-size: 1.2rem; font-weight: 600; }
 .planet {
   position: absolute; border-radius: var(--radius-full); cursor: pointer;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  transition: transform 0.4s ease-out, box-shadow 0.4s ease-out, opacity 0.4s ease;
+  transition: transform 0.35s ease-out, box-shadow 0.4s ease-out, opacity 0.4s ease;
   user-select: none;
+  /* Parallax via CSS variables set by JS — never overwritten */
+  transform: translate(var(--parallax-x, 0px), var(--parallax-y, 0px));
 }
-.planet:hover { transform: scale(1.08); z-index: 20; }
-.planet:active { transform: scale(0.97); }
+.planet:hover {
+  transform: translate(var(--parallax-x, 0px), var(--parallax-y, 0px)) scale(1.08);
+  z-index: 20;
+}
+.planet:active {
+  transform: translate(var(--parallax-x, 0px), var(--parallax-y, 0px)) scale(0.97);
+}
 
 .planet-icon { font-size: 3rem; margin-bottom: 4px; pointer-events: none; }
 .planet-name { font-size: 1.1rem; font-weight: 600; color: var(--text-primary); pointer-events: none; }

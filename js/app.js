@@ -32,6 +32,43 @@ function hideAllViews() {
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
 }
 
+// ========== Parallax engine (shared, throttled) ==========
+let parallaxRaf = null;
+let mouseX = 0, mouseY = 0;
+let parallaxActive = false;
+
+function startParallax(scene) {
+  if (parallaxActive) return;
+  parallaxActive = true;
+
+  scene.addEventListener('mousemove', (e) => {
+    mouseX = e.clientX / window.innerWidth - 0.5;
+    mouseY = e.clientY / window.innerHeight - 0.5;
+  });
+
+  function tick() {
+    const planets = scene.querySelectorAll('.planet');
+    planets.forEach((p, i) => {
+      const depth = 0.02 * (i + 1);
+      const dx = mouseX * 20 * depth;
+      const dy = mouseY * 20 * depth;
+      // Use CSS variables so hover/active transform isn't overwritten
+      p.style.setProperty('--parallax-x', dx + 'px');
+      p.style.setProperty('--parallax-y', dy + 'px');
+    });
+    parallaxRaf = requestAnimationFrame(tick);
+  }
+  tick();
+}
+
+function stopParallax(scene) {
+  parallaxActive = false;
+  if (parallaxRaf) {
+    cancelAnimationFrame(parallaxRaf);
+    parallaxRaf = null;
+  }
+}
+
 // ========== L1: Home ==========
 function showHome() {
   document.getElementById('view-home').classList.add('active');
@@ -40,17 +77,7 @@ function showHome() {
   renderPlanets(scene, (subjectId) => {
     location.hash = 'subject/' + subjectId;
   });
-
-  // Mouse parallax
-  scene.addEventListener('mousemove', (e) => {
-    const planets = scene.querySelectorAll('.planet');
-    const cx = e.clientX / window.innerWidth - 0.5;
-    const cy = e.clientY / window.innerHeight - 0.5;
-    planets.forEach((p, i) => {
-      const depth = 0.02 * (i + 1);
-      p.style.transform = `translate(${cx * 20 * depth}px, ${cy * 20 * depth}px)`;
-    });
-  });
+  startParallax(scene);
 }
 
 // ========== L2: Subject ==========
